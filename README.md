@@ -88,7 +88,7 @@ This project is a **deep-dive showcase** of modern asynchronous Android developm
 
 <div align="center">
 
-[![Download APK](https://img.shields.io/badge/⬇️%20Download%20APK-Latest%20Release-3DDC84?style=for-the-badge&logo=android&logoColor=white)](#)
+[![Download APK](https://img.shields.io/badge/⬇️%20Download%20APK-Latest%20Release-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://drive.google.com/file/d/1OT8zJ87dtMYvSmR9IZ3lMpEmMsaIHfRZ/view?usp=sharing)
 [![Play Store](https://img.shields.io/badge/🛒%20Play%20Store-Coming%20Soon-FFCA28?style=for-the-badge&logo=googleplay&logoColor=black)](#)
 
 </div>
@@ -108,9 +108,15 @@ This project is a **deep-dive showcase** of modern asynchronous Android developm
     <td align="center"><b>Completed</b></td>
   </tr>
   <tr>
-    <td>All tasks pending ⏳</td>
-    <td>Parallel progress bars 📊</td>
-    <td>Success ✅ / Failure ❌ results</td>
+    <td>
+      <img width="300" alt="Calculator Screen" src="https://github.com/user-attachments/assets/2049027b-d8fe-4b3a-8b1a-24befb288d82"/>
+    </td>
+    <td>
+      <img width="300" alt="Calculator Screen" src="https://github.com/user-attachments/assets/b0a12a8f-b4d2-4630-8641-599142e2b354"/>
+    </td>
+    <td>
+         <img width="300" alt="Calculator Screen" src="https://github.com/user-attachments/assets/3732da7e-a081-4764-bcd6-aa7dfdfc5f5e"/>
+   </td>
   </tr>
 </table>
 
